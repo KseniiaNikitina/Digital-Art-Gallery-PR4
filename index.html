@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Art Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+    <button class="theme-toggle" id="themeToggle" type="button">
+    Dark / Light
+    </button>
+
+        <a href="#" class="logo">
+            DIGITAL<span>ART.</span>
+        </a>
+
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <p class="subtitle">DIGITAL ART & 3D DESIGN</p>
+
+            <h1>
+                Visual stories<br>
+                through digital art.
+            </h1>
+
+            <p class="hero-description">
+                A collection of creative experiments,
+                digital illustrations and 3D artworks.
+            </p>
+
+            <a href="#gallery" class="hero-button">
+                Explore Gallery →
+            </a>
+
+        </section>
+
+
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+
+            <div class="section-heading">
+
+                <p class="subtitle">SELECTED WORKS</p>
+
+                <h2>My Gallery</h2>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <article class="art-card">
+
+                    <img
+                        src="images/art1.png"
+                        alt="Abstract 3D artwork"
+                        loading="lazy">
+
+                    <h3>Abstract Forms</h3>
+                    <p>3D Art / 2026</p>
+                    <h3>Abstract Forms</h3>
+                    <p>3D Art / 2026</p>
+                    <button class="like-button" type="button">
+                        <span class="like-icon">♡</span>
+                        <span class="like-count">0</span>
+                    </button>
+
+                </article>
+
+                </article>
+
+
+                <article class="art-card">
+
+                    <img
+                        src="images/art2.png"
+                        alt="Digital architecture artwork"
+                        loading="lazy">
+
+                    <h3>Digital Space</h3>
+                    <p>Environment / 2026</p>
+                    <button class="like-button" type="button">
+                        <span class="like-icon">♡</span>
+                        <span class="like-count">0</span>
+                    </button>
+
+                </article>
+
+
+                <article class="art-card">
+
+                    <img
+                        src="images/art3.png"
+                        alt="Surreal digital artwork"
+                        loading="lazy">
+
+                    <h3>Dream World</h3>
+                    <p>3D Design / 2026</p>
+                    <button class="like-button" type="button">
+                        <span class="like-icon">♡</span>
+                        <span class="like-count">0</span>
+                    </button>
+
+                </article>
+
+
+                <article class="art-card">
+
+                    <img
+                        src="images/art4.png"
+                        alt="Minimalist 3D composition"
+                        loading="lazy">
+
+                    <h3>Minimal Objects</h3>
+                    <p>3D Modeling / 2026</p>
+                    <button class="like-button" type="button">
+                        <span class="like-icon">♡</span>
+                        <span class="like-count">0</span>
+                    </button>
+
+                </article>
+
+
+                <article class="art-card">
+
+                    <img
+                        src="images/art5.png"
+                        alt="Abstract digital sculpture"
+                        loading="lazy">
+
+                    <h3>Digital Sculpture</h3>
+                    <p>3D Art / 2026</p>
+                    <button class="like-button" type="button">
+                        <span class="like-icon">♡</span>
+                        <span class="like-count">0</span>
+                    </button>
+
+                </article>
+
+
+                <article class="art-card">
+
+                    <img
+                        src="images/art6.png"
+                        alt="Creative 3D scene"
+                        loading="lazy">
+
+                    <h3>Other Dimensions</h3>
+                    <p>3D Scene / 2026</p>
+                    <button class="like-button" type="button">
+                        <span class="like-icon">♡</span>
+                        <span class="like-count">0</span>
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about" id="about">
+
+            <p class="subtitle">ABOUT THE PROJECT</p>
+
+            <h2>Creativity has no limits.</h2>
+
+            <p>
+                Digital Art Gallery is a creative space
+                dedicated to exploring visual ideas,
+                digital environments and 3D art.
+            </p>
+
+        </section>
+        <!-- Reviews Section -->
+<section class="reviews" id="reviews">
+
+    <p class="subtitle">YOUR FEEDBACK</p>
+
+    <h2>Leave a Review</h2>
+
+    <p class="reviews-counter">
+        Total reviews: <span id="reviewCount">0</span>
+    </p>
+
+    <form id="reviewForm">
+
+        <label for="reviewName">Your name</label>
+        <input
+            type="text"
+            id="reviewName"
+            placeholder="Enter your name"
+            required
+            minlength="2">
+
+        <label for="reviewText">Your review</label>
+        <textarea
+            id="reviewText"
+            placeholder="Write your review..."
+            required
+            minlength="5"></textarea>
+
+        <button type="submit">
+            Submit Review
+        </button>
+
+    </form>
+
+    <div id="reviewList" class="review-list"></div>
+
+</section>
+
+
+        <!-- SVG Graphics Section -->
+        <section class="video-section">
+
+            <p class="subtitle">CREATIVE ELEMENT</p>
+
+            <h2>Digital Creativity</h2>
+
+            <svg
+                width="150"
+                height="150"
+                viewBox="0 0 150 150"
+                role="img"
+                aria-label="Abstract decorative geometric artwork">
+
+                <circle
+                    cx="75"
+                    cy="75"
+                    r="60"
+                    fill="#b89cff"
+                    opacity="0.2">
+
+                </circle>
+
+                <rect
+                    x="40"
+                    y="40"
+                    width="70"
+                    height="70"
+                    rx="12"
+                    fill="none"
+                    stroke="#b89cff"
+                    stroke-width="4"
+                    transform="rotate(45 75 75)">
+
+                </rect>
+
+                <circle
+                    cx="75"
+                    cy="75"
+                    r="18"
+                    fill="#b89cff">
+
+                </circle>
+
+            </svg>
+
+        </section>
+
+
+        <!-- Video Section -->
+        <section class="video-section">
+
+            <p class="subtitle">BEHIND THE SCENES</p>
+
+            <h2>Creative Process</h2>
+
+            <video controls width="100%" aria-label="Video showing the creative process">
+
+                <source
+                    src="video/process.mp4"
+                    type="video/mp4">
+
+                <source
+                    src="video/process.webm"
+                    type="video/webm">
+
+                Your browser does not support video.
+
+            </video>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <p>© 2026 Digital Art Gallery</p>
+
+        <p>Created with creativity.</p>
+
+    </footer>
+
+</body>
+
+</html>
